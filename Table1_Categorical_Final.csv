@@ -1,0 +1,16 @@
+"Variable","Category","Frequency","Percentage"
+"Population served","(1) <25,000",329,36.6
+"Population served","(2) 25,000-49,999",190,21.1
+"Population served","(3) 50,000-99,999",135,15
+"Population served","(4) 100,000-249,999",126,14
+"Population served","(5) 250,000-499,999",47,5.2
+"Population served","(6) 500,000-999,999",44,4.9
+"Population served","(7) 1,000,000+",29,3.2
+"Governance structure","local ",675,75
+"Governance structure","shared",39,4.3
+"Governance structure","state ",186,20.7
+"Jurisdiction type","city        ",117,13
+"Jurisdiction type","city-county ",9,1
+"Jurisdiction type","county      ",666,74
+"Jurisdiction type","multi-city  ",33,3.7
+"Jurisdiction type","multi-county",75,8.3
