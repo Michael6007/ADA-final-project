@@ -181,7 +181,7 @@ dev.off()
 # ============================================================
 
 png(
-  "Figure1_Staffing_Distribution_Final.png",
+  "Figure2_Staffing_vs_Services.png",
   width = 1800,
   height = 1200,
   res = 200
